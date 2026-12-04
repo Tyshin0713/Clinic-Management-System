@@ -1,0 +1,70 @@
+Date: 14/6/2026
+Doctor ID 1: D001
+Doctor ID 2: D002
+Doctor ID (Extra): D003,D004
+Nurse ID 1: N001
+Nurse ID 2: N002
+Nurse ID 3: N003
+Nurse ID (Extra): 
+Shift: Morning
+-------------------------------
+Date: 14/6/2026
+Doctor ID 1: D003
+Doctor ID 2: D004
+Doctor ID (Extra): 
+Nurse ID 1: N002
+Nurse ID 2: N003
+Nurse ID 3: N004
+Nurse ID (Extra): 
+Shift: Night
+-------------------------------
+Date: 15/6/2026
+Doctor ID 1: D001
+Doctor ID 2: D002
+Doctor ID (Extra): 
+Nurse ID 1: N001
+Nurse ID 2: N002
+Nurse ID 3: N003
+Nurse ID (Extra): 
+Shift: Morning
+-------------------------------
+Date: 15/6/2026
+Doctor ID 1: D003
+Doctor ID 2: D004
+Doctor ID (Extra): 
+Nurse ID 1: N002
+Nurse ID 2: N001
+Nurse ID 3: N004
+Nurse ID (Extra): 
+Shift: Night
+-------------------------------
+Date: 16/6/2026
+Doctor ID 1: D001
+Doctor ID 2: D002
+Doctor ID (Extra): D003
+Nurse ID 1: N001
+Nurse ID 2: N002
+Nurse ID 3: N003
+Nurse ID (Extra): N004
+Shift: Morning
+-------------------------------
+Date: 16/6/2026
+Doctor ID 1: D001
+Doctor ID 2: D002
+Doctor ID (Extra): 
+Nurse ID 1: N002
+Nurse ID 2: N003
+Nurse ID 3: N004
+Nurse ID (Extra): 
+Shift: Night
+-------------------------------
+Date: 17/6/2026
+Doctor ID 1: D003
+Doctor ID 2: D004
+Doctor ID (Extra): D001
+Nurse ID 1: N001
+Nurse ID 2: N002
+Nurse ID 3: N003
+Nurse ID (Extra): 
+Shift: Morning
+-------------------------------

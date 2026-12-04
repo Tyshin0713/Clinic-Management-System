@@ -1,0 +1,6 @@
+
+Patient ID: 
+Temperature: 
+Blood Pressure: 
+Heart Rate: 
+------------------------

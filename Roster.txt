@@ -1,0 +1,19 @@
+# staffID,role,name,date,shift
+
+D001,Doctor,Dr Lim,2026-05-20,Morning
+D002,Doctor,Dr Tan,2026-05-20,Evening
+N001,Nurse,Aina,2026-05-20,Morning
+N002,Nurse,Jason,2026-05-20,Evening
+N003,Nurse,Siti,2026-05-20,Night
+
+D001,Doctor,Dr Lim,2026-05-21,Evening
+D002,Doctor,Dr Tan,2026-05-21,Morning
+N001,Nurse,Aina,2026-05-21,Night
+N002,Nurse,Jason,2026-05-21,Morning
+N003,Nurse,Siti,2026-05-21,Evening
+
+D001,Doctor,Dr Lim,2026-05-22,Morning
+D002,Doctor,Dr Tan,2026-05-22,Evening
+N001,Nurse,Aina,2026-05-22,Evening
+N002,Nurse,Jason,2026-05-22,Night
+N003,Nurse,Siti,2026-05-22,Morning

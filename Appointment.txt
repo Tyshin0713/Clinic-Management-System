@@ -1,0 +1,54 @@
+Appointment ID: A001
+Patient ID: P003
+Doctor ID: D002
+Nurse ID: N001
+Date: 20/6/2026
+Time: 17:00
+Status: Completed
+Appointment type: Booking
+------------------------
+Appointment ID: A002
+Patient ID: P010
+Doctor ID: D003
+Nurse ID: N001
+Date: 23/6/2026
+Time: 15:00
+Status: Completed
+Appointment type: Walk-in
+------------------------
+Appointment ID: A003
+Patient ID: P004
+Doctor ID: D001
+Nurse ID: N003
+Date: 25/6/2026
+Time: 9:00
+Status: Completed
+Appointment type: Booking
+------------------------
+Appointment ID: A004
+Patient ID: P001
+Doctor ID: D002
+Nurse ID: N002
+Date: 29/6/2026
+Time: 11:00
+Status: Ongoing
+Appointment type: Walk-in
+------------------------
+Appointment ID: A005
+Patient ID: P008
+Doctor ID: D001
+Nurse ID: N003
+Date: 29/6/2026
+Time: 15:00
+Status: Pending
+Appointment type: Booking
+------------------------
+Appointment ID: A006
+Patient ID: P001
+Doctor ID: D001
+Nurse ID:null
+Date: 3/7/2026
+Time: 11:00
+Status: Pending
+Appointment type: Booking
+------------------------

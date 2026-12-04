@@ -1,0 +1,4 @@
+P002,Sarah Lim,Hypertension,Reduce salt intake and regular exercise,Follow—up appointment in a month
+P001,John Tan,Influenza,Rest and drink plenty Of fluids,Review if symptoms persist more than 5 days
+P003,Michael Lee,Gastritis,Avoid spicy foods and eat regular meal,Return if abdominal pain worsens.
+P001,John Tan,Seasonal Allergy, take Antihistamines,Avoid dust

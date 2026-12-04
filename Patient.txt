@@ -1,0 +1,120 @@
+Patient ID: P001
+Name: Ali
+Age: 18
+Gender: Male
+Phone Number: 0123456789
+-------------------------
+Patient ID: P002
+Name: Aisyah
+Age: 21
+Gender: Female
+Phone Number: 0128373028
+-------------------------
+Patient ID: P003
+Name: Jason
+Age: 28
+Gender: Male
+Phone Number: 019890283
+-------------------------
+Patient ID: P004
+Name: Siti
+Age: 19
+Gender: Female
+Phone Number: 0187289037
+-------------------------
+Patient ID: P005
+Name: Lim Wei
+Age: 27
+Gender: Male
+Phone Number: 016829064
+-------------------------
+Patient ID: P006
+Name: Tan Hui
+Age: 16
+Gender: Male
+Phone Number: 0149087253
+-------------------------
+Patient ID: P007
+Name: Daniel
+Age: 42
+Gender: Male
+Phone Number: 019862465
+-------------------------
+Patient ID: P008
+Name: Farah
+Age: 22
+Gender: Female
+Phone Number: 0129381232
+-------------------------
+Patient ID: P009
+Name: Arif
+Age: 37
+Gender: Male
+Phone Number: 016236485
+-------------------------
+Patient ID: P010
+Name: Chloe
+Age: 20
+Gender: Female
+Phone Number: 019876543
+-------------------------
+Patient ID: P011
+Name: Irfan
+Age: 24
+Gender: Male
+Phone Number: 0165364892
+-------------------------
+Patient ID: P012
+Name: Jasmine
+Age: 22
+Gender: Female
+Phone Number: 0170987625
+-------------------------
+Patient ID: P013
+Name: Ravi
+Age: 53
+Gender: Male
+Phone Number: 019782637
+-------------------------
+Patient ID: P014
+Name: Sofea
+Age: 19
+Gender: Female
+Phone Number: 0192356748
+-------------------------
+Patient ID: P015
+Name: Kelvin Yap
+Age: 29
+Gender: Male
+Phone Number: 0198976756
+-------------------------
+Patient ID: P016
+Name: Nurul
+Age: 60
+Gender: Female
+Phone Number: 0145367843
+-------------------------
+Patient ID: P017
+Name: Ethan
+Age: 21
+Gender: Male
+Phone Number: 0134567890
+-------------------------
+Patient ID: P018
+Name: Shairfah
+Age: 32
+Gender: Female
+Phone Number: 0198907890
+-------------------------
+Patient ID: P019
+Name: Iskandar
+Age: 44
+Gender: Male
+Phone Number: 0190984263
+-------------------------
+Patient ID: P020
+Name: Michelle
+Age: 26
+Gender: Male
+Phone Number: 0156743832
+-------------------------

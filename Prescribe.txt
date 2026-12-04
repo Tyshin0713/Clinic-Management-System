@@ -1,0 +1,4 @@
+John Tan,Paracetamol 500mg,1 tablet,Every 6 hours when needed, 5 days,After meal
+Sarah Lim,Paracetamol 500mgAmlodipine 5mg,1 tablet,Once daily,30 days,Take at the same time every day
+Michael Lee,Omeprazole 20mg,1 capsule,Once daily before breakfast,14 days,Avoid spicy and acidic foodsJohn Tan,Loratadine 10 mg,1 tablet,once a day,14 day,take after meal
+John Tan ,Loratadine 10mg,1 tablet,once daily,14 days,take after meal

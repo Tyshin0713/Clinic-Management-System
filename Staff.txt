@@ -1,0 +1,77 @@
+Staff ID: D001
+Name: Jason Tan
+Role: Doctor
+Phone Number: 012-4837291
+Username: jtan
+Password: Jason123
+-------------------------------
+Staff ID: D002
+Name: Sarah Lim
+Role: Doctor
+Phone Number: 017-6629184
+Username: slim
+Password: sarah123
+-------------------------------
+Staff ID: N001
+Name: Emily Wong
+Role: Nurse
+Phone Number: 011-5273861
+Username: ewong
+Password: emily123
+-------------------------------
+Staff ID: N002
+Name: Adam Lee
+Role: Nurse
+Phone Number: 017-63789017
+Username: alee
+Password: adam123
+-------------------------------
+Staff ID: R001
+Name: Clhloe Ng
+Role: Receptionist
+Phone Number: 018-7308435
+Username: cng
+Password: chloe123
+-------------------------------
+Staff ID: R002
+Name: Kevin Goh
+Role: Receptionist
+Phone Number: 019-73936227
+Username: kgoh
+Password: kevin123
+-------------------------------
+Staff ID: D003
+Name: Melissa Yap
+Role: Doctor
+Phone Number: 019-28097391
+Username: myap
+Password: mel123
+-------------------------------
+Staff ID: N003
+Name: Daniel Chew
+Role: Nurse
+Phone Number: 014-5829371
+Username: dchew
+Password: daniel123
+-------------------------------
+Staff ID: R003
+Name: Nicole Ong
+Role: Receptionist
+Phone Number: 012-9154826
+Username: nong
+Password: nicole123
+-------------------------------
+Staff ID: D004
+Name: Ryan Khoo
+Role: Doctor
+Phone Number: 017-31238912
+Username: rkhoo
+Password: ryan123
+-------------------------------
+Staff ID: N004
+Name: Amie
+Role: Nurse
+Phone Number: 012-73921639
+Username: emie
+Password: emie123
+-------------------------------
